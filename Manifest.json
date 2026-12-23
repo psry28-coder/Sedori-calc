@@ -1,0 +1,26 @@
+{
+  "name": "せどり3媒体 一括計算・相場検索",
+  "short_name": "せどり3媒体",
+  "description": "メルカリ・ヤフオク・Yahoo!フリマの仕入れ上限額を片手で一括計算し、過去相場を1タップ検索できる店舗せどり向けPWAです。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%230f172a'/%3E%3Crect x='48' y='48' width='416' height='416' rx='80' fill='%231e293b'/%3E%3Ctext x='256' y='286' text-anchor='middle' font-family='sans-serif' font-weight='900' font-size='210' fill='%2310b981'%3E%C2%A5%3C/text%3E%3Crect x='116' y='348' width='280' height='36' rx='18' fill='%23f59e0b'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%230f172a'/%3E%3Crect x='48' y='48' width='416' height='416' rx='80' fill='%231e293b'/%3E%3Ctext x='256' y='286' text-anchor='middle' font-family='sans-serif' font-weight='900' font-size='210' fill='%2310b981'%3E%C2%A5%3C/text%3E%3Crect x='116' y='348' width='280' height='36' rx='18' fill='%23f59e0b'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
